@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusEvents</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Campus<span>Events</span></div>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#events">Events</a>
+            <a href="#register">Register</a>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">YOUR CAMPUS. YOUR EXPERIENCE.</p>
+
+            <h1>Discover Events.<br>
+                <span>Create Memories.</span>
+            </h1>
+
+            <p class="hero-text">
+                Explore college events, participate in activities,
+                and make your campus life unforgettable.
+            </p>
+
+            <a href="#events" class="btn">Explore Events</a>
+        </div>
+    </section>
+
+    <section class="events-section" id="events">
+        <h2>Upcoming Events</h2>
+        <p>Discover what's happening on your campus.</p>
+
+        <div class="event-container" id="eventContainer"></div>
+    </section>
+
+    <section class="register-section" id="register">
+        <h2>Register for an Event</h2>
+
+        <form id="registrationForm">
+            <input type="text" id="name"
+                placeholder="Student Name" required>
+
+            <input type="text" id="rollNumber"
+                placeholder="Roll Number" required>
+
+            <input type="email" id="email"
+                placeholder="Email Address" required>
+
+            <input type="text" id="department"
+                placeholder="Department" required>
+
+            <select id="eventName" required>
+                <option value="">Select an Event</option>
+            </select>
+
+            <button type="submit">Register Now</button>
+        </form>
+
+        <p id="message"></p>
+    </section>
+
+    <footer>
+        <p>© 2026 CampusEvents | College Event Registration System</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
